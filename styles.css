@@ -1,0 +1,20 @@
+/* Basic styles for login page */
+:root{
+  --bg:#f3f6fb;--card:#ffffff;--accent:#2563eb;--text:#0f172a;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,Segoe UI,system-ui,Arial,sans-serif;color:var(--text);background:linear-gradient(180deg,#eef4ff 0%,var(--bg) 100%)}
+.login-root{min-height:100vh;display:grid;place-items:center;padding:2rem}
+.card{width:100%;max-width:420px;background:var(--card);padding:2rem;border-radius:12px;box-shadow:0 6px 20px rgba(15,23,42,0.08)}
+h1{margin:0 0 1rem;font-size:1.25rem}
+label{display:block;font-size:0.875rem;margin-top:0.75rem}
+input[type="text"],input[type="password"]{width:100%;padding:0.65rem 0.75rem;margin-top:0.25rem;border:1px solid #dbe8ff;border-radius:8px;font-size:1rem}
+.pw-row{display:flex;gap:0.5rem;align-items:center}
+.pw-row input{flex:1}
+#toggle-pw{background:transparent;border:1px solid #e6eefc;padding:0.5rem 0.65rem;border-radius:8px;color:var(--accent);cursor:pointer}
+button.btn-primary{background:var(--accent);color:#fff;border:none;padding:0.75rem 1rem;border-radius:8px;font-weight:600;cursor:pointer}
+.actions{margin-top:1rem}
+#msg{margin-top:0.75rem;font-size:0.95rem;color:#b91c1c}
+.hint{margin-top:1rem;font-size:0.85rem;color:#475569}
+input:focus,button:focus{outline:3px solid rgba(37,99,235,0.12);outline-offset:2px}
+@media (max-width:420px){.card{padding:1.25rem;border-radius:8px}}
